@@ -1,0 +1,18 @@
+iPhone 消息发送提示音
+
+来源：BigSoundBank
+  页面：https://bigsoundbank.com/message-sent-s1313.html
+  直链：https://bigsoundbank.com/UPLOAD/mp3/1313.mp3
+  内容：录制 iPhone 的消息发送音（"Noise from a message sent from an Apple branded device"）
+
+授权：CC0 1.0 公有领域
+  免费使用（含商用）、无需署名、可修改和再分发。
+  这是从 BigSoundBank 合法获取的开源素材，不是从剪映提取的会员音效。
+
+文件：
+  iPhone消息发送音_原版.mp3      网站原文件，0.46 秒，开头有 67ms 静音
+  iPhone消息发送音_去静音版.mp3   推荐使用，0.41 秒，已裁掉开头静音、两端 6ms 淡入淡出
+  iPhone消息发送音_去静音版.wav   同上，无损 WAV 格式
+
+下载备注：BigSoundBank 页面上的 Download 按钮走 download.php 倒计时/广告流程，
+容易拿到 HTML 而非音频；WAV 直链也会返回 403。上面的 MP3 是页面的直链原文件。

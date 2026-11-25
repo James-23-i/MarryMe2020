@@ -1,0 +1,53 @@
+{
+  "file": "D:\\marry2\\video\\01-2020年疫情\\01-寒假一起回家\\寒假一起回家_成片.mp4",
+  "duration": 26.42,
+  "resolution": "1280x720",
+  "fps": 24.0,
+  "summary": {
+    "fail": 0,
+    "warn": 0,
+    "verdict": "通过"
+  },
+  "checks": [
+    {
+      "check": "分辨率",
+      "level": "pass",
+      "detail": "1280x720"
+    },
+    {
+      "check": "像素格式",
+      "level": "pass",
+      "detail": "yuv420p"
+    },
+    {
+      "check": "时长",
+      "level": "pass",
+      "detail": "26.42s"
+    },
+    {
+      "check": "音轨",
+      "level": "pass",
+      "detail": "aac 48000Hz 2ch"
+    },
+    {
+      "check": "响度",
+      "level": "pass",
+      "detail": "-14.9 LUFS"
+    },
+    {
+      "check": "黑场",
+      "level": "pass",
+      "detail": "未检出 ≥0.5s 黑场"
+    },
+    {
+      "check": "静帧",
+      "level": "pass",
+      "detail": "未检出 ≥2s 静帧"
+    },
+    {
+      "check": "码率",
+      "level": "pass",
+      "detail": "约 6.5 Mbps，文件 20.4MB"
+    }
+  ]
+}
